@@ -1,0 +1,10 @@
+#all datasets are excluded from git tracking
+*.csv
+*.json
+*.xlsx
+*online_retail_ii.zip
+
+#venv
+.venv/
+
+.env
