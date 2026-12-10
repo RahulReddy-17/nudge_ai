@@ -4,7 +4,7 @@ import pandas as pd
 import os
 
 ROOT_DIR = Path(os.path.dirname(os.path.abspath(__file__))).parent.parent
-DATA_DIR = ROOT_DIR / "analytics-service/data/raw"
+DATA_DIR = ROOT_DIR / "data" / "raw"
 file_path = DATA_DIR / "online_retail_II.xlsx"
 
 if not file_path.exists():
